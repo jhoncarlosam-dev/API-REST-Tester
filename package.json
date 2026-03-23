@@ -1,0 +1,25 @@
+{
+  "name": "api-rest-tester",
+  "version": "1.0.0",
+  "description": "A lightweight API testing framework with HTML reporting — built to demonstrate real QA skills.",
+  "type": "module",
+  "main": "runner.js",
+  "scripts": {
+    "test":          "node runner.js",
+    "test:posts":    "node runner.js --suite posts",
+    "test:users":    "node runner.js --suite users",
+    "test:comments": "node runner.js --suite comments",
+    "test:poke":     "node runner.js --suite poke",
+    "test:weather":  "node runner.js --suite weather",
+    "report":        "open reports/latest-report.html || xdg-open reports/latest-report.html"
+  },
+  "keywords": [
+    "api-testing", "qa", "rest", "automation",
+    "javascript", "node", "testing", "report"
+  ],
+  "author": "Jhon Carlos Acevedo Mendoza <jhoncarlosam001@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
